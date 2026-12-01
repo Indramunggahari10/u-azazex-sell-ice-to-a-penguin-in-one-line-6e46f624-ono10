@@ -1,3 +1,7 @@
+[![Bounty](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+[![Rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/Indramunggahari10/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624-ono10/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+[![Reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/Indramunggahari10/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624-ono10/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
+
 # Sell Ice to a Penguin in One Line
 
 A make.fun text-competition entry: one line that pitches a cube of ice to a
